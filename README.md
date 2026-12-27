@@ -4,7 +4,7 @@ An interactive map of the world of Khaled AlKhamissi's novel, in Arabic and Engl
 
 ## Publish on GitHub Pages
 
-Put **only the contents of this `site` folder** in the repository. The novel's PDF sits one level up and must not be uploaded.
+Put only the contents of this folder in the repository. `index.html` asks search engines not to list the page; delete its `robots` line when the map is ready to be found.
 
 1. Create an empty repository on GitHub.
 2. From inside this folder: `git init -b main`, `git add .`, `git commit -m "Novel map"`, then add the remote and push.
